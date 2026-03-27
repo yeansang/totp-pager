@@ -2,12 +2,11 @@
 
 [English](README.md)
 
-
 이 프로젝트는 ESP32 디바이스와 ST7789 TFT LCD 디스플레이를 활용한 하드웨어
-기반의 **Time-based One-Time Password (TOTP) 생성기(페이저)**입니다. Wi-Fi에
-연결하여 NTP로 시간을 동기화하고, 설정된 계정들의 안전한 2단계 인증(2FA) 코드를
-생성하고 화면에 표시합니다. 기본적으로 esp32를 탑재한 모든 기기에서 동작
-할것으로 예상되지만, Lilygo사의 T-Display를 추천합니다.
+기반의 Time-based One-Time Password (TOTP) 생성기입니다. Wi-Fi에 연결하여 NTP로
+시간을 동기화하고, 설정된 계정들의 안전한 2단계 인증(2FA) 코드를 생성하고 화면에
+표시합니다. 기본적으로 esp32를 탑재한 모든 기기에서 동작 할것으로 예상되지만,
+Lilygo사의 T-Display를 추천합니다.
 [T-Display](https://lilygo.cc/en-us/products/t-display)
 
 ![alt text](sample_image.webp)
@@ -56,7 +55,7 @@
    static const totp_account_t totp_accounts[] = {
        {"GitHub", "JBSWY3DPEHPK3PXP"},
        {"Google", "ONSWG4TFOQ======"},
-       // 필요한 만큼 배열에 계정 추가 (최대 12자리의 이름 권장)
+       // 필요한 만큼 배열에 계정 추가
    };
    ```
    _참고: Base32로 인코딩된 비밀키를 입력해야 합니다._
